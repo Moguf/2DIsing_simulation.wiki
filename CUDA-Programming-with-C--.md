@@ -1,2 +1,0 @@
-Welcome to the 2DIsing_simulation wiki!
-とりあえず、２次元IsingのプログラミングをしながらCUDAでのプログラミングを学んでいく。
